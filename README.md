@@ -5,7 +5,7 @@
 </p>
 <h3 align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=6A11CB&center=true&vCenter=true&width=600&lines=IT+Engineering+Student+%40+SVIT+Vasad;Frontend+Developer+Intern;HTML+%E2%80%A2+CSS+%E2%80%A2+Bootstrap+%E2%80%A2+Python;Data+Analysis+%26+AI%2FML+Explorer;Always+learning%2C+always+building" alt="Typing SVG">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=6A11CB&center=true&vCenter=true&width=650&lines=BE+IT+Engineer+%289.6+CGPA%29+%40+SVIT+Vasad;Frontend+%26+Full-Stack+Developer+Intern;Frappe+Framework+%E2%80%A2+LMS+Development;HTML+%E2%80%A2+CSS+%E2%80%A2+Bootstrap+%E2%80%A2+Python;Data+Analysis+%26+AI%2FML+Explorer" alt="Typing SVG">
   </a>
 </h3>
 
@@ -15,13 +15,13 @@
   <img src="https://komarev.com/ghpvc/?username=aaiyushi2511&color=00ff88&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
-### 💻 A Passionate IT Engineering Student & Frontend Developer
+### 💻 BE IT Engineering Graduate (9.6 CGPA) & Frontend Developer
 
-I’m an **Information Technology Engineering student at SVIT Vasad** with hands-on experience in **frontend development** and **web-based projects**. Skilled in **HTML, CSS, Bootstrap, and Python**, with a foundational understanding of **data analysis** and basic **AI/ML** concepts through projects like **IPL Analysis**.
+I’m an **Information Technology Engineering graduate from SVIT Vasad (9.6 CGPA)** with hands-on experience in **frontend and full-stack development** and **web-based projects**. Skilled in **HTML, CSS, Bootstrap, Python, and the Frappe Framework**, with a foundational understanding of **data analysis** and basic **AI/ML** concepts through projects like **IPL Analysis**.
 
-My goal is to contribute to innovative, **data-driven and intelligent software solutions**. Hackathon experience has strengthened my teamwork, adaptability, and problem-solving abilities.
+My goal is to contribute to innovative, **data-driven and intelligent software solutions**. Internship and hackathon experience has strengthened my teamwork, adaptability, and problem-solving abilities.
 
-💬 **Ask me about:** Frontend Development, Web Projects, Python, Data Analysis, Hackathons.
+💬 **Ask me about:** Frontend Development, Frappe / LMS Development, Web Projects, Python, Data Analysis, Hackathons.
 <br>
 <p align="center">
   <a href="https://gdg.community.dev/gdg-on-campus-sardar-vallabhbhai-patel-institute-of-technology-vasad-india/" target="_blank">
@@ -49,6 +49,14 @@ My goal is to contribute to innovative, **data-driven and intelligent software s
 
 ### 🧩 Experience
 
+<strong>🔹 Intern (8th Semester, 3180701) @ NeuroWeb Solutions, Vadodara</strong>
+<ul>
+  <li>Designed, developed, and deployed a full-stack <strong>Learning Management System (LMS) on the Frappe Framework</strong> for managing student registration, course enrollment, fee payment, assessment tracking, and certificate management.</li>
+  <li>Built custom DocTypes (Student, Instructor, Course, Course Material, Enrollment, Fee Payment, Assessment, Certificate), a student verification workflow (<em>Pending Verification → Verified / Rejected</em>), and a dedicated <strong>LMS Instructor</strong> role for controlled onboarding and access.</li>
+  <li>Created six self-contained web pages (Landing, Student Auth & Registration, Course Enrollment, Fee Payment, Instructor Profile, Student Profile) in HTML, CSS &amp; JavaScript with a Pastel Sky Blue &amp; Cotton White theme, fetching dynamic data via <code>fetch()</code> with <code>X-Frappe-CSRF-Token</code>.</li>
+  <li>Developed an analytics dashboard with <strong>7 Chart.js charts</strong>, 4 Query &amp; Script Reports, and Number Cards tracking platform KPIs; hosted on a local Frappe Bench (<code>lms.localhost</code>).</li>
+</ul>
+
 <strong>🔹 Frontend Developer Intern @ Absolute Web Pvt. Limited</strong> (July 2025)
 <ul>
   <li>Created responsive, user-friendly web interfaces using <strong>HTML, CSS, Bootstrap, and basic JavaScript</strong>.</li>
@@ -71,7 +79,7 @@ My goal is to contribute to innovative, **data-driven and intelligent software s
 
 | Qualification | Institution | Details |
 | --- | --- | --- |
-| **BE (Pursuing), Information Technology** (2022–2026) | SVIT, Vasad | Bachelor of Engineering in Information Technology |
+| **BE, Information Technology** (2022–2026) | SVIT, Vasad | Bachelor of Engineering in Information Technology — **Completed · CGPA 9.6 / 10** |
 | **HSC, Science** — March 2022 | Phoenix Concept School, Makarpura, Vadodara | Aggregate **76%** · PR **84.95** |
 | **SSC** — March 2020 | Auxilium Convent School, Makarpura, Vadodara | Aggregate **86%** · PR **98.94** |
 
@@ -94,6 +102,8 @@ My goal is to contribute to innovative, **data-driven and intelligent software s
   <img src="https://img.shields.io/badge/Seaborn-4B0082?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Kaggle-00ABE1?style=for-the-badge&logo=kaggle&logoColor=white" />
   <img src="https://img.shields.io/badge/Py_game-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Frappe-2490EF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" />
 </p>
 
 <strong>Soft Skills:</strong> Time Management · Multi-Tasking · Team Work · Problem Solving · Critical Thinking · Adaptability
