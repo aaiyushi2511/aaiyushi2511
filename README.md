@@ -2,7 +2,7 @@
 
 # Hi, I'm Aayushi Shah 👋
 
-**Front-end web developer** building clean, responsive interfaces with HTML, CSS, and JavaScript.
+**BE Information Technology (SVIT Vasad)** · Front-end web developer building clean, responsive interfaces with HTML, CSS, and JavaScript.
 
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
@@ -13,7 +13,7 @@
 
 ## About me
 
-I'm a web developer who enjoys turning ideas into simple, usable interfaces. Most of my work focuses on **front-end fundamentals** — semantic HTML, modern CSS layouts, and vanilla JavaScript interactions — and I learn best by building real projects and practicing new techniques.
+I'm a **BE Information Technology graduate from SVIT Vasad** who enjoys turning ideas into simple, usable interfaces. Most of my work focuses on **front-end fundamentals** — semantic HTML, modern CSS layouts, and vanilla JavaScript interactions — and I learn best by building real projects and practicing new techniques.
 
 - 🧩 **What I build:** responsive landing pages, authentication screens, and interactive forms
 - 📚 **How I grow:** hands-on practicals, small experiments, and refactoring old code
@@ -33,6 +33,10 @@ I'm a web developer who enjoys turning ideas into simple, usable interfaces. Mos
 - **UI:** Responsive design, Flexbox, Grid, animations, form validation
 - **Tools:** Git, GitHub, VS Code
 - **Concepts:** Semantic markup, accessibility basics, front-end project structure
+
+## Education
+
+- 🎓 **Bachelor of Engineering (BE), Information Technology** — [SVIT Vasad](https://svitvasad.ac.in/), Gujarat, India
 
 ## Let's connect
 
