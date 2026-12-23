@@ -40,9 +40,6 @@ My goal is to contribute to innovative, **data-driven and intelligent software s
   <a href="mailto:mpaayushishah001060@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-mpaayushishah001060-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
-  <a href="https://wa.me/918320737852" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-%2B91%208320737852-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
-  </a>
   <a href="https://github.com/aaiyushi2511" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-aaiyushi2511-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
